@@ -1,0 +1,176 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #ffff;
+    font-family: "Kumbh Sans", sans-serif;
+  
+    ;
+}
+
+img {
+    width: 150px;
+}
+
+.img-logo {
+    margin-top: -30px;
+    margin-left: 25px;
+}
+
+ul {
+    list-style-type: none;
+    display: flex;
+    gap: 20px;
+    font-weight: bold;
+    font-size: 14px;
+
+
+}
+
+.last-nav {
+    display: flex;
+    margin-right: 20px;
+    gap: 10px;
+    margin-left: 100px;
+}
+
+.header-nav {
+    display: flex;
+    gap: 400px;
+    margin-top: -20px;
+    margin-bottom: 10px;
+
+}
+
+.nav-bar {
+    margin-top: 37px;
+}
+
+.img-glob {
+    width: 30px;
+}
+
+.globe {
+    margin-top: 28px;
+}
+
+.profile-img {
+    width: 30px;
+}
+
+.profile {
+    margin-top: 27px;
+}
+
+.car-img {
+    width: 1530px;
+    height: 700px;
+    margin-top: -60px;
+
+}
+
+.main-img {
+    position: relative;
+    overflow: visible;
+
+}
+
+.text {
+    position: absolute;
+    top: 10px;
+    color: #ffff;
+    font-size: 50px;
+    margin-left: 600px;
+
+}
+
+.button {
+    position: absolute;
+    top: 80px;
+    margin-left: 550px;
+
+}
+
+.order-but {
+    background-color: #3e6ae1;
+    color: #ffff;
+    padding: 10px 60px;
+    border-radius: 8px;
+    border: none;
+    font-size: 14px;
+}
+
+.button-2 {
+    position: absolute;
+    top: 80px;
+    margin-left: 750px;
+}
+
+.learn-but {
+    background-color: #ffff;
+    color: black;
+    padding: 10px 60px;
+    border-radius: 8px;
+    border: none;
+    font-size: 14px;
+    
+}
+
+.order-but:hover {
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+    cursor: pointer;
+}
+
+.learn-but:hover {
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+    cursor: pointer;
+}
+
+.wheel {
+    background-color: #F8FAFC;
+    display: flex;
+    border-radius: 6px;
+    width: 500px;
+    height: 185px;
+    gap: 50px;
+
+}
+
+.charge {
+    background-color: #F8FAFC;
+    display: flex;
+    border-radius: 6px;
+    width: 500px;
+    height: 185px;
+    gap: 45px;
+}
+
+.two-box {
+    display: flex;
+    justify-content: space-evenly;
+}
+#carouselExampleCaptions {
+    width: 1300px;
+   
+    
+}
+.carousel-inner {
+    position: relative;
+    overflow: visible;
+}
+.carousal-custom {
+     position: absolute;
+  top: 50%; /* adjust as needed */
+  left: 10%;
+  z-index: 10;
+  color: #ffff;
+  text-align: left;
+}
+.ul-2 {
+    color: #5c5e62;
+    margin-left: 600px;
+}
+
